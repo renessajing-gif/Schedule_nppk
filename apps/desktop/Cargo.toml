@@ -1,0 +1,12 @@
+[package]
+name = "schedule-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+schedule-ui = { path = "../../crates/ui" }
+
+[lints]
+workspace = true

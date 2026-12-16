@@ -1,0 +1,22 @@
+[package]
+name = "schedule-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+schedule-solver = { path = "../solver" }
+schedule-storage = { path = "../storage" }
+schedule-documents = { path = "../documents" }
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+rfd = { version = "0.15", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock", "serde"] }
+schedule-domain.workspace = true
+schedule-application.workspace = true
+
+[lints]
+workspace = true

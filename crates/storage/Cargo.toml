@@ -1,0 +1,13 @@
+[package]
+name = "schedule-storage"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+mysql = { version = "26", default-features = false, features = ["minimal-rust", "native-tls"] }
+serde_json = "1"
+
+[lints]
+workspace = true

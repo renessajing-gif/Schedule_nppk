@@ -1,0 +1,12 @@
+/target/
+/dist/
+/.local/
+/.env
+/.env.*
+!/.env.example
+/config/local.toml
+*.log
+/*.xlsx
+/.codex/
+/.agents/
+/.aws/

@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/desktop",
+    "crates/domain",
+    "crates/application",
+    "crates/solver",
+    "crates/storage",
+    "crates/documents",
+    "crates/ui",
+]
+default-members = ["apps/desktop"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+publish = false
+
+[workspace.dependencies]
+schedule-domain = { path = "crates/domain" }
+schedule-application = { path = "crates/application" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
