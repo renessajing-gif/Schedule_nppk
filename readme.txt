@@ -1,5 +1,5 @@
 Сборка для Windows 10/11 x64
-Требуется Rust через rustup, версия Rust не ниже 1.88.
+Требуется Rust, версия Rust не ниже 1.88.
 команды PowerShell 
 rustup toolchain install stable-x86_64-pc-windows-gnu
 $env:RUSTFLAGS = '-C linker=rust-lld'
