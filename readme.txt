@@ -5,7 +5,7 @@ rustup toolchain install stable-x86_64-pc-windows-gnu
 $env:RUSTFLAGS = '-C linker=rust-lld'
 cargo +stable-x86_64-pc-windows-gnu build --locked --release -p schedule-desktop
 
-Программа: target/release/schedule-desktop.exe
+
 
 Проверки:
 cargo +stable-x86_64-pc-windows-gnu check --locked --workspace --all-targets
